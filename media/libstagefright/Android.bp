@@ -274,6 +274,7 @@ cc_library {
         "SimpleDecodingSource.cpp",
         "StagefrightMediaScanner.cpp",
         "SurfaceMediaSource.cpp",
+        "TableXInit.cpp" ,
         "ThrottledSource.cpp",
         "Utils.cpp",
         "VideoFrameScheduler.cpp",
